@@ -1,0 +1,10 @@
+[project]
+name = "voiceaudit"
+version = "1.0.0"
+description = "Deterministic safety/invariant auditing for autonomous voice agents (100k calls/day)"
+requires-python = ">=3.10,<3.13"
+dependencies = []            # zero third-party runtime dependencies => nothing to drift, nothing to pin wrong
+
+[tool.pytest.ini_options]    # optional: tests are plain unittest, pytest also works if installed
+pythonpath = ["src", "tests"]
+testpaths = ["tests"]
